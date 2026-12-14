@@ -20,6 +20,10 @@ spec:
           ports:
             - name: http
               containerPort: 8080
+          envFrom:
+            - secretRef:
+                name: api-secret
+                optional: true    # en prod, ce secret n'existe pas encore
           readinessProbe:
             httpGet:
               path: /healthz

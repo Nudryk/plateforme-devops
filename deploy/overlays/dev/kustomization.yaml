@@ -7,4 +7,4 @@ resources:
 images:
 - name: api
   newName: ghcr.io/nudryk/plateforme-devops
-  newTag: a05dd5af
+  newTag: 576fad95

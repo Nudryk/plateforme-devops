@@ -5,8 +5,8 @@ resources:
   - ../../base
 images:
   - name: api
-    newName: api
-    newTag: initial
+    newName: ghcr.io/nudryk/plateforme-devops
+    newTag: a05dd5af
 replicas:
   - name: api
     count: 2
